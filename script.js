@@ -3,7 +3,7 @@
 (() => {
     const navbar  = document.getElementById('navbar');
     const navLinks = document.getElementById('navLinks');
-    const navSocial = document.querySelector('.nav-social');
+    const navMenu = document.getElementById('navMenu');
     const toggle  = document.getElementById('navToggle');
     const backBtn = document.getElementById('backToTop');
     const themeBtn = document.getElementById('themeToggle');
@@ -39,27 +39,61 @@
         });
     }
 
-    /* ---- Mobile nav toggle ---- */
-    if (toggle && navLinks) {
-        toggle.addEventListener('click', () => {
-            navLinks.classList.toggle('open');
-            if (navSocial) navSocial.classList.toggle('open');
-            const isOpen = navLinks.classList.contains('open');
+    /* ---- Mobile navigation ---- */
+    if (toggle && navMenu && navLinks) {
+        const setMenu = (open) => {
+            navMenu.classList.toggle('open', open);
+            toggle.setAttribute('aria-expanded', String(open));
             if (toggleIcon) {
-                toggleIcon.className = isOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+                toggleIcon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+            }
+        };
+
+        toggle.addEventListener('click', () => setMenu(!navMenu.classList.contains('open')));
+        navLinks.addEventListener('click', (event) => {
+            if (event.target.closest('a')) setMenu(false);
+        });
+        navbar.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && navMenu.classList.contains('open')) {
+                setMenu(false);
+                toggle.focus();
             }
         });
-
-        /* Close menu when any nav link is clicked (anchor scroll) */
-        navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                if (navLinks.classList.contains('open')) {
-                    navLinks.classList.remove('open');
-                    if (navSocial) navSocial.classList.remove('open');
-                    if (toggleIcon) toggleIcon.className = 'fa-solid fa-bars';
-                }
-            });
+        window.matchMedia('(min-width: 901px)').addEventListener('change', (event) => {
+            if (event.matches) setMenu(false);
         });
+    }
+
+    /* ---- GitHub repository catalog ---- */
+    const catalog = document.querySelector('[data-repository-catalog]');
+    if (catalog) {
+        const search = catalog.querySelector('#repository-search');
+        const category = catalog.querySelector('#repository-category');
+        const status = catalog.querySelector('[data-repository-status]');
+        const normalize = (text) => text.toLowerCase().replace(/[^a-z0-9+#.]+/g, ' ').trim();
+        const repositories = Array.from(catalog.querySelectorAll('[data-repository]'), (row) => ({
+            row,
+            searchable: normalize(row.textContent + ' ' + row.dataset.keywords),
+        }));
+
+        const filter = () => {
+            const query = normalize(search.value);
+            const words = query ? query.split(' ') : [];
+            let visible = 0;
+            for (const { row, searchable } of repositories) {
+                const matchesCategory = !category.value || row.dataset.category === category.value;
+                row.hidden = !(matchesCategory && words.every((word) => searchable.includes(word)));
+                if (!row.hidden) visible += 1;
+            }
+            status.textContent = visible
+                ? `${visible} of ${repositories.length} repositories`
+                : 'No repositories match your search.';
+        };
+
+        search.addEventListener('input', filter);
+        category.addEventListener('change', filter);
+        catalog.querySelector('[data-repository-controls]').hidden = false;
+        filter();
     }
 
     /* ---- Back-to-top button ---- */

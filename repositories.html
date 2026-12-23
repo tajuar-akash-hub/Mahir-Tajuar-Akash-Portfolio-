@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GitHub repository catalog for Mahir Tajuar Akash. Browse public projects, labs, coursework, and forks.">
+    <title>GitHub repositories | Mahir Tajuar Akash</title>
+
+    <link rel="icon" href="./images/hero.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="navbar" class="site-header">
+        <div class="container nav-inner">
+            <a href="./index.html" class="logo">AKASH</a>
+            <div class="nav-menu" id="navMenu">
+                <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+                    <a href="./index.html#experience">Experience</a>
+                    <a href="./index.html#projects">Projects</a>
+                    <a href="./index.html#research">Research</a>
+                    <a href="./repositories.html" aria-current="page">GitHub</a>
+                    <a href="./credentials.html">Credentials</a>
+                    <a href="./index.html#contact">Contact</a>
+                </nav>
+                <div class="nav-social">
+                    <a href="https://www.linkedin.com/in/mahir-tajuar-akash/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/tajuar-akash-hub" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:tajuar.akash@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://wa.me/8801905293360" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+            <button class="mobile-nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="resource-header">
+            <div class="container">
+                <h1>GitHub repositories</h1>
+                <p>Browse 105 public repositories, including ML projects, deployment labs, coursework, and forks.</p>
+                <p class="resource-links"><a href="https://github.com/tajuar-akash-hub?tab=repositories">View GitHub profile <span aria-hidden="true">↗</span></a></p>
+            </div>
+        </section>
+        <section class="section archive-section" aria-label="Repository catalog" data-repository-catalog>
+            <div class="container">
+                <div class="archive-controls" data-repository-controls hidden>
+                    <div>
+                        <label for="repository-search">Search repositories</label>
+                        <input id="repository-search" type="search" placeholder="Name, technology, or topic" autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="repository-category">Category</label>
+                        <select id="repository-category">
+                            <option value="">All categories</option>
+                            <option value="ml">AI &amp; data</option>
+                            <option value="mlops">MLOps &amp; infrastructure</option>
+                            <option value="apps">Apps &amp; web</option>
+                            <option value="learning">Teaching &amp; practice</option>
+                            <option value="forks">Forks</option>
+                            <option value="other">Other repositories</option>
+                        </select>
+                    </div>
+                </div>
+                <p class="archive-status" role="status" data-repository-status>105 repositories</p>
+                <ul class="repository-grid">
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/AscendEd---AI-EdTech-Platform-with-Gamified-Learning">AscendEd---AI-EdTech-Platform-with-Gamified-Learning</a>
+                        <p class="repo-meta">Apps &amp; web · Python</p>
+                        <p>AI learning platform with course-video and book Q&amp;A, gamification, and mock interviews.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/BanglaGuard-AI-Bengali-Hate-Speech-Detection-Using-Transformers">BanglaGuard-AI-Bengali-Hate-Speech-Detection-Using-Transformers</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                        <p>Bengali text classification using BanglaBERT and XLM-R.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Bengali-Hate-Speech-Dataset">Bengali-Hate-Speech-Dataset</a>
+                        <p class="repo-meta">Forks</p>
+                        <p>Fork of a Bengali hate speech dataset.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/DocuMind-AI---Intelligent-PDF-Knowledge-Assistant">DocuMind-AI---Intelligent-PDF-Knowledge-Assistant</a>
+                        <p class="repo-meta">AI &amp; data · Python</p>
+                        <p>PDF question answering with page-level citations, FastAPI, Streamlit, and a persistent FAISS index.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/first-contributions">first-contributions</a>
+                        <p class="repo-meta">Forks</p>
+                        <p>Fork of the open-source contribution walkthrough.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Hackathon26-AI-Powered-Education">Hackathon26-AI-Powered-Education</a>
+                        <p class="repo-meta">Forks</p>
+                        <p>Fork of the AI-powered education hackathon project.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Health_Insurance_Fraud_Detection">Health_Insurance_Fraud_Detection</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                        <p>Health insurance fraud detection experiments.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/LLM-Powered-E_Commerce-Search-Engine">LLM-Powered-E_Commerce-Search-Engine</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                        <p>LLM-powered product search prototype.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="mlops" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/MLOps-and-AI-Engineering-course-report-">MLOps-and-AI-Engineering-course-report-</a>
+                        <p class="repo-meta">MLOps &amp; infrastructure</p>
+                        <p>Course delivery reviews for MLOps and AI Engineering.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="mlops" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/model-canary-lab">model-canary-lab</a>
+                        <p class="repo-meta">MLOps &amp; infrastructure · Shell</p>
+                        <p>Model canary deployment lab.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="other" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/My_portfolio">My_portfolio</a>
+                        <p class="repo-meta">Other repositories · CSS</p>
+                        <p>Source code for this portfolio.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="mlops" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Poridhi_MLOPS">Poridhi_MLOPS</a>
+                        <p class="repo-meta">MLOps &amp; infrastructure · Python</p>
+                        <p>Modular ML workflow for predicting income levels.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/prettier-excalidraw">prettier-excalidraw</a>
+                        <p class="repo-meta">Forks</p>
+                        <p>Fork of an Excalidraw diagram styling tool.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="mlops" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/ray-serve-triton-observability">ray-serve-triton-observability</a>
+                        <p class="repo-meta">MLOps &amp; infrastructure · Python</p>
+                        <p>ONNX model serving with Ray Serve and NVIDIA Triton, monitored with Prometheus and Grafana.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="other" data-keywords="config github-config">
+                        <a href="https://github.com/tajuar-akash-hub/tajuar-akash-hub">tajuar-akash-hub</a>
+                        <p class="repo-meta">Other repositories</p>
+                        <p>GitHub profile and project highlights.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/transcribe">transcribe</a>
+                        <p class="repo-meta">Forks</p>
+                        <p>Fork of a Whisper-based transcription tool.</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/52-programming-problems-by-Tamim-Shahriar-Subeen-All-solutions-using-cpp-and-python">52-programming-problems-by-Tamim-Shahriar-Subeen-All-solutions-using-cpp-and-python</a>
+                        <p class="repo-meta">Teaching &amp; practice · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/AI-Driven-E-commerce-Personalization-Engine">AI-Driven-E-commerce-Personalization-Engine</a>
+                        <p class="repo-meta">AI &amp; data</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/AI-ML-Related-session-by-me">AI-ML-Related-session-by-me</a>
+                        <p class="repo-meta">Teaching &amp; practice</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="other" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Akash-profile">Akash-profile</a>
+                        <p class="repo-meta">Other repositories · CSS</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Assignment-1-">Assignment-1-</a>
+                        <p class="repo-meta">Teaching &amp; practice · HTML</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/awesome-deep-learning-resources">awesome-deep-learning-resources</a>
+                        <p class="repo-meta">Forks</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Bangla_Hate_Speech_Detection_using_BanglaBERT">Bangla_Hate_Speech_Detection_using_BanglaBERT</a>
+                        <p class="repo-meta">AI &amp; data · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Beecrowd-all-solved-problem-">Beecrowd-all-solved-problem-</a>
+                        <p class="repo-meta">Teaching &amp; practice</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="bangla-nlp banglabert nlp">
+                        <a href="https://github.com/tajuar-akash-hub/Bengali_Hate_Speech_Detection_Using_BanglaBERT_-_XLM_R_">Bengali_Hate_Speech_Detection_Using_BanglaBERT_-_XLM_R_</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Bert-variations-new">Bert-variations-new</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/bert_based_model">bert_based_model</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/BERT_Variations">BERT_Variations</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Books">Books</a>
+                        <p class="repo-meta">Forks</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/c-programming">c-programming</a>
+                        <p class="repo-meta">Teaching &amp; practice</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Calculator-using-Java-Swing">Calculator-using-Java-Swing</a>
+                        <p class="repo-meta">Apps &amp; web · Java</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/chat_with_multiple_pdf">chat_with_multiple_pdf</a>
+                        <p class="repo-meta">AI &amp; data · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/CLBLP-2023">CLBLP-2023</a>
+                        <p class="repo-meta">Forks</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Codeforces-all-Usefull-snippets-and-algorithm-">Codeforces-all-Usefull-snippets-and-algorithm-</a>
+                        <p class="repo-meta">Teaching &amp; practice</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Codeforces_all_contest_codes">Codeforces_all_contest_codes</a>
+                        <p class="repo-meta">Teaching &amp; practice · C++</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Colab_files">Colab_files</a>
+                        <p class="repo-meta">AI &amp; data</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Computer_Vision">Computer_Vision</a>
+                        <p class="repo-meta">AI &amp; data</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Data-Analytics-">Data-Analytics-</a>
+                        <p class="repo-meta">AI &amp; data · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Datasets">Datasets</a>
+                        <p class="repo-meta">AI &amp; data</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Deep-learning">Deep-learning</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/deep-learning-keras-tf-tutorial">deep-learning-keras-tf-tutorial</a>
+                        <p class="repo-meta">Forks</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/djago_module9">djago_module9</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/django-week3-assignment3">django-week3-assignment3</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/django_ass1_pday1_modelFromPractice">django_ass1_pday1_modelFromPractice</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/django_class_based_view">django_class_based_view</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Django_mid_pday1">Django_mid_pday1</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Django_practise_ass_2_1">Django_practise_ass_2_1</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/django_week3_pday_1">django_week3_pday_1</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/django_week3_pday_2">django_week3_pday_2</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/django_week_4_pday2-">django_week_4_pday2-</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="mlops" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/End-to-End-Machine-Learning-Project">End-to-End-Machine-Learning-Project</a>
+                        <p class="repo-meta">MLOps &amp; infrastructure · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="other" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Error_week_6">Error_week_6</a>
+                        <p class="repo-meta">Other repositories · HTML</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/FastApi">FastApi</a>
+                        <p class="repo-meta">Apps &amp; web · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="mlops" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Feast">Feast</a>
+                        <p class="repo-meta">MLOps &amp; infrastructure</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/final-django-assignment">final-django-assignment</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Fine-tune-LLM">Fine-tune-LLM</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Fine-tune_BERT">Fine-tune_BERT</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Flutter_Project">Flutter_Project</a>
+                        <p class="repo-meta">Apps &amp; web</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Genai_project">Genai_project</a>
+                        <p class="repo-meta">AI &amp; data · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="other" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Innovative_Skills">Innovative_Skills</a>
+                        <p class="repo-meta">Other repositories · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Java-first-Lab">Java-first-Lab</a>
+                        <p class="repo-meta">Teaching &amp; practice</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Java_lab_all_codes">Java_lab_all_codes</a>
+                        <p class="repo-meta">Teaching &amp; practice · Java</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Labs">Labs</a>
+                        <p class="repo-meta">Teaching &amp; practice · Rust</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/langchain">langchain</a>
+                        <p class="repo-meta">AI &amp; data · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/LeetCode_Problems-">LeetCode_Problems-</a>
+                        <p class="repo-meta">Teaching &amp; practice</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Login-System-using-Java-swing-and-Mysql-">Login-System-using-Java-swing-and-Mysql-</a>
+                        <p class="repo-meta">Apps &amp; web · Java</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Login_system-using-Java-Swing">Login_system-using-Java-Swing</a>
+                        <p class="repo-meta">Apps &amp; web · Java</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Machine-learning-algorithms">Machine-learning-algorithms</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Machine_learning_projects">Machine_learning_projects</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Machine_learning_using_cpp_by_Tajuar_Akash">Machine_learning_using_cpp_by_Tajuar_Akash</a>
+                        <p class="repo-meta">AI &amp; data</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/module_28_repo">module_28_repo</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/My-info-using-Java-swing">My-info-using-Java-swing</a>
+                        <p class="repo-meta">Apps &amp; web · Java</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/my_blog_project_django">my_blog_project_django</a>
+                        <p class="repo-meta">Apps &amp; web · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="other" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/my_cv_and_resume">my_cv_and_resume</a>
+                        <p class="repo-meta">Other repositories</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Nasa-_space_apps_fastapi">Nasa-_space_apps_fastapi</a>
+                        <p class="repo-meta">Apps &amp; web · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/nasa_space_apps_frontend">nasa_space_apps_frontend</a>
+                        <p class="repo-meta">Apps &amp; web · JavaScript</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Natural-Language-Processing">Natural-Language-Processing</a>
+                        <p class="repo-meta">Forks</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/New_website">New_website</a>
+                        <p class="repo-meta">Apps &amp; web</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/NLP">NLP</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/NLP_pipelines">NLP_pipelines</a>
+                        <p class="repo-meta">AI &amp; data</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Online-Book-shop-management-Project">Online-Book-shop-management-Project</a>
+                        <p class="repo-meta">Apps &amp; web · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Operating-System-CPU-Scheduling-Algorithms">Operating-System-CPU-Scheduling-Algorithms</a>
+                        <p class="repo-meta">Teaching &amp; practice · C++</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/phitron-programme-list">phitron-programme-list</a>
+                        <p class="repo-meta">Teaching &amp; practice · C</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Phitron_Batch_7_2025">Phitron_Batch_7_2025</a>
+                        <p class="repo-meta">Teaching &amp; practice · C++</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/phitron_mentorship_first_session_streamlit">phitron_mentorship_first_session_streamlit</a>
+                        <p class="repo-meta">Teaching &amp; practice · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Phitron_ml_bootcamp">Phitron_ml_bootcamp</a>
+                        <p class="repo-meta">Teaching &amp; practice · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/python_final">python_final</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Python_mid">Python_mid</a>
+                        <p class="repo-meta">Teaching &amp; practice · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/pytorch">pytorch</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/rag_based_system_pdf_to_answer">rag_based_system_pdf_to_answer</a>
+                        <p class="repo-meta">AI &amp; data · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/ScalpCare_By_Dewmini">ScalpCare_By_Dewmini</a>
+                        <p class="repo-meta">Forks</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Scrap-googles-search-result-using-selenium-and-streamlit">Scrap-googles-search-result-using-selenium-and-streamlit</a>
+                        <p class="repo-meta">Apps &amp; web · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="learning" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/SDP-Assignment-2">SDP-Assignment-2</a>
+                        <p class="repo-meta">Teaching &amp; practice · HTML</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Simple-Authentication-Authorization-Form">Simple-Authentication-Authorization-Form</a>
+                        <p class="repo-meta">Apps &amp; web · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Simple-Car-Mart-website-using-Django.">Simple-Car-Mart-website-using-Django.</a>
+                        <p class="repo-meta">Apps &amp; web · HTML</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="other" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Simple-musician_album-directory-using-Class-based-view">Simple-musician_album-directory-using-Class-based-view</a>
+                        <p class="repo-meta">Other repositories · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Simple-Task-management-Project-using-Django">Simple-Task-management-Project-using-Django</a>
+                        <p class="repo-meta">Apps &amp; web · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="forks" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/SlaydeSequeira">SlaydeSequeira</a>
+                        <p class="repo-meta">Forks</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Smart_Garbage_management_project">Smart_Garbage_management_project</a>
+                        <p class="repo-meta">Apps &amp; web · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Smart_Garbage_management_working">Smart_Garbage_management_working</a>
+                        <p class="repo-meta">Apps &amp; web · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="other" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/test__">test__</a>
+                        <p class="repo-meta">Other repositories</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="other" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/test_repo_for_colaboration">test_repo_for_colaboration</a>
+                        <p class="repo-meta">Other repositories · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/text_extract_from_pdf_rag_system">text_extract_from_pdf_rag_system</a>
+                        <p class="repo-meta">AI &amp; data · Python</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="ml" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Unsupervised_algorithms">Unsupervised_algorithms</a>
+                        <p class="repo-meta">AI &amp; data · Jupyter Notebook</p>
+                    </li>
+                    <li class="repo-row" data-repository data-category="apps" data-keywords="">
+                        <a href="https://github.com/tajuar-akash-hub/Web_Scraping_using_Selenium">Web_Scraping_using_Selenium</a>
+                        <p class="repo-meta">Apps &amp; web · Jupyter Notebook</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 <strong>Mahir Tajuar Akash</strong></p>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html></
