@@ -1009,7 +1009,7 @@ body, .site-header, .timeline-card, .project-card, .research-card,
     border-bottom: 1px solid var(--border);
 }
 
-.resource-header h1 {
+.resource-header h1, .resource-header h2 {
     font-size: clamp(1.9rem, 4vw, 3rem);
     line-height: 1.14;
     letter-spacing: -0.035em;
@@ -1094,3 +1094,45 @@ body, .site-header, .timeline-card, .project-card, .research-card,
 .class-recording { padding: 18px; }
 .class-recording h3 { line-height: 1.45; }
 .class-recording p { margin-top: 8px; }
+
+/* ===== Photos and certificates ===== */
+.honor-grid { margin-bottom: 12px; }
+.honor-card { padding: 18px; }
+.honor-lead { margin-top: 14px; }
+
+.evidence-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.evidence-gallery figure { flex: 0 1 148px; min-width: min(118px, 100%); }
+
+.evidence-preview {
+    display: block;
+    overflow: hidden;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--bg-alt);
+}
+
+.evidence-preview:hover { border-color: var(--accent-strong); }
+
+.evidence-preview img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+}
+
+.honor-lead img { aspect-ratio: 16 / 9; object-fit: cover; }
+
+.evidence-gallery figcaption, .honor-lead figcaption {
+    margin-top: 4px;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.35;
+}
+
+.honor-card .resource-link { margin-top: 14px; }
