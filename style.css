@@ -140,7 +140,7 @@ button {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 24px;
+    gap: 18px;
     height: 64px;
 }
 
@@ -159,7 +159,7 @@ button {
 
 .nav-links {
     display: flex;
-    gap: clamp(14px, 2vw, 28px);
+    gap: clamp(12px, 1.5vw, 24px);
     flex: 1;
     justify-content: center;
 }
