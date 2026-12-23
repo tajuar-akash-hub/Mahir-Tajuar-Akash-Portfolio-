@@ -986,17 +986,6 @@ body, .site-header, .timeline-card, .project-card, .research-card,
 
 .section-action .btn { white-space: normal; }
 
-.more-panel {
-    margin-top: 24px;
-    padding: 16px 20px;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    background: var(--surface);
-}
-
-.more-panel summary { cursor: pointer; font-weight: 600; }
-.more-panel .timeline { margin-top: 20px; }
-
 .skills-groups {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
