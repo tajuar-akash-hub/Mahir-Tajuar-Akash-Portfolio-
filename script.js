@@ -59,7 +59,7 @@
                 toggle.focus();
             }
         });
-        window.matchMedia('(min-width: 901px)').addEventListener('change', (event) => {
+        window.matchMedia('(min-width: 1025px)').addEventListener('change', (event) => {
             if (event.matches) setMenu(false);
         });
     }

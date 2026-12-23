@@ -845,7 +845,7 @@ button {
 }
 
 /* ===== Responsive ===== */
-@media (max-width: 900px) {
+@media (max-width: 1024px) {
     .nav-menu {
         display: none;
         position: absolute;
@@ -1095,3 +1095,12 @@ body, .site-header, .timeline-card, .project-card, .research-card,
         grid-template-columns: minmax(0, 1fr);
     }
 }
+
+.classes-section {
+    padding-bottom: clamp(36px, 6vw, 62px);
+    border-bottom: 1px solid var(--border);
+}
+
+.class-recording { padding: 18px; }
+.class-recording h3 { line-height: 1.45; }
+.class-recording p { margin-top: 8px; }
